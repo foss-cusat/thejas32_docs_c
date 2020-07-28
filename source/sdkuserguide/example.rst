@@ -1,0 +1,20 @@
+Example Programs
+================
+
+The example programs can be found under the ``examples/`` directory.
+
+- uart/hello_world
+
+  - Prints "Hello, World" to ``uart0``.
+
+- spi/spi_write_read_pgm
+
+  - Writes some data to ``eeprom`` and read backs the data using ``spi``.
+
+- i2c/EEPROM_24aa64
+
+  - Writes some data to ``eeprom`` and read backs the data using ``i2c``.
+
+- gpio/gpio_write_read_pgm
+
+ - Read and Write to ``gpio-pins``.

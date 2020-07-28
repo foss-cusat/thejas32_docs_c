@@ -1,0 +1,19 @@
+Creating a Project
+==================
+
+It is recommended create an new project by coping any sample projects from ``examples/`` directory. You can also make a new Project by just coping the **MakeFile** only.
+
+Recommended Method : 
+
+- Copy any example poject and rename, say *your_custom_project*.
+
+- Remove all **.c** and **.h** files in  *your_custom_project*.
+
+- Create your own **.c** file say, *your_custom_project.c* and implement your logic.
+
+- Include necessary API header files to use supported hardwares like SPI,I2C etc.
+
+- Use ``make`` command to build your project.
+
+.. note::
+   Please refer example projects for understanding API usage.
