@@ -1,10 +1,10 @@
-Installing MDP SDK
-==================
+Installing Vega SDK
+===================
 
 Supported Systems
 -----------------
 
-MDP SDK currently supports only Linux.
+Vega SDK currently supports only Linux.
 
 Linux support is officially provided to distributions we distribute
 builds of the RISC-V toolchain for. Currently, these distributions are
@@ -24,28 +24,28 @@ To use this SDK, you will need the following software available on your machine:
 - GNU Make
 - Git
 - Minicom
-- The MDP Tools
+- The Vega Tools
 
-Install the MDP Tools
----------------------
+Install the Vega Tools
+----------------------
 
-MDP Tools contains necessary RISC-V Toolchains to compile C/C++ programs.To Install MDP Tools :
+Vega Tools contains necessary RISC-V Toolchains to compile C/C++ programs.To Install Vega Tools :
 
 .. code-block:: bash
 
-   git clone http://10.176.19.212:3000/MDP/mdp-tools.git
-   cd mdp-tools
+   git clone https://gitlab.com/cdac-vega/vega-tools.git
+   cd vega-tools
    ./setup-env.sh
 
-Install the MDP SDK
+Install the Vega SDK
 ---------------------
 
-To install MDP SDK :
+To install Vega SDK :
 
 .. code-block:: bash
 
-   git clone http://10.176.19.212:3000/MDP/mdp-sdk.git
-   cd mdp-sdk
+   git clone https://gitlab.com/cdac-vega/vega-sdk.git
+   cd vega-sdk
    ./setup-env.sh
 
 Updating the SDK/Tools

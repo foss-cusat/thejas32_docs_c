@@ -1,5 +1,5 @@
 *****************
-Vega SOC Overview
+Vega SoC Overview
 *****************
 
 .. toctree::

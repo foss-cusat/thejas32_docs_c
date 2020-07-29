@@ -1,7 +1,7 @@
 Vega
 ====
 
-C-DAC is spearheading the Microprocessor Development Programme initiated and funded by MeitY with the mission objective to design and develop indigenously, a family of Microprocessors, related IPs and the complete ecosystem to enable fully indigenous product development that meets various requirements in the strategic, industrial and commercial sectors.
+C-DAC is spearheading the **Microprocessor Development Programme** initiated and funded by MeitY with the mission objective to design and develop indigenously, a family of Microprocessors, related IPs and the complete ecosystem to enable fully indigenous product development that meets various requirements in the strategic, industrial and commercial sectors.
 
 .. toctree::
    :maxdepth: 3

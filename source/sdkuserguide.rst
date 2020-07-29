@@ -1,13 +1,13 @@
-**************
-SDK User Guide
-**************
+********************
+Vega SDK User Guide
+********************
 
-MDP SDK is a C/C++ platform maintained by C-DAC.Which makes it easy to develop C/C++ Application programs for MDP Processors.The SDK framework is light weight and customizable.
+Vega SDK is a C/C++ platform maintained by C-DAC.Which makes it easy to develop C/C++ Application programs for Vega Processors.The SDK framework is light weight and customizable.
 
-C-DAC MDP-SDK is available from the `MDP-SDK Repository`_.
+C-DAC Vega SDK is available from the `Vega SDK Repository`_.
 
-.. _MDP-SDK Repository:
-   http://10.176.19.212:3000/MDP/mdp-sdk
+.. _Vega SDK Repository:
+   https://gitlab.com/cdac-vega/vega-sdk
 
 .. toctree::
    :maxdepth: 2
