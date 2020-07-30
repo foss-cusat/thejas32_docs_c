@@ -4,10 +4,7 @@ Installing Vega SDK
 Supported Systems
 -----------------
 
-Vega SDK currently supports only Linux.
-
-Linux support is officially provided to distributions we distribute
-builds of the RISC-V toolchain for. Currently, these distributions are
+Vega SDK supports Linux machines only.Currently the Linux distributions that support Vega SDK are :
 
 - Ubuntu 18.04
 - Ubuntu 20.04
@@ -19,17 +16,34 @@ toolchain.
 Prerequisites
 -------------
 
-To use this SDK, you will need the following software available on your machine:
+To use this SDK, you will need the following software available on your Linux machine :
 
 - GNU Make
+
+.. code-block:: bash
+    
+   sudo apt install build-essential
+
 - Git
+
+.. code-block:: bash
+    
+   sudo apt install git
+   git config --global user.name "Your Name"
+   git config --global user.email "youremail@yourdomain.com"
+
 - Minicom
+
+.. code-block:: bash
+    
+   sudo apt install minicom
+
 - The Vega Tools
 
 Install the Vega Tools
 ----------------------
 
-Vega Tools contains necessary RISC-V Toolchains to compile C/C++ programs.To Install Vega Tools :
+Vega Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities.To Install Vega Tools :
 
 .. code-block:: bash
 
@@ -51,10 +65,14 @@ To install Vega SDK :
 Updating the SDK/Tools
 ----------------------
 
-If you'd like to update your SDK/Tools to the latest version, goto repspective directory and:
+If you'd like to update your SDK/Tools to the latest version, goto repspective directory and :
 
 .. code-block:: bash
 
    git pull origin master
    git submodule update --init --recursive
+   ./setup-env.sh
+
+.. note::
+   It is recommended to update **Vega Tools** before you update **Vega SDK**.
 
