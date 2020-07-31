@@ -17,4 +17,8 @@ The example programs can be found under the ``examples/`` directory.
 
 - gpio/gpio_write_read_pgm
 
- - Read and Write to ``gpio-pins``.
+  - Read and Write to ``gpio-pins``.
+
+- timer/timer_sample_pgm
+
+  - Timers are loaded with values and waits for interrupt in polling mode.

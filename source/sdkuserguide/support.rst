@@ -19,3 +19,6 @@ The supported hardwares in  API can be found under the ``bsp/drivers/`` director
 
   - gpio related API functions are defined in ``gpio/``.
 
+- TIMER
+
+  - timer related API functions are defined in ``timer/``.
