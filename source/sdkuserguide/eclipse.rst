@@ -34,9 +34,9 @@ Opening SDK Projects in Eclipse IDE
 
 .. image:: eclipse/eclipse_open_makefile.jpg
     :align: center
-    :alt: Open Makefile Project with Exsiting Code
+    :alt: Open Makefile Project with Existing Code
 
-- Browse to existing code location and click **Finsh** button.
+- Browse to existing code location and click **Finish** button.
 
 .. note::
    To Create a new project refer :ref:`Creating a Project` Section of Documentation.
