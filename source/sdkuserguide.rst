@@ -1,12 +1,12 @@
 ********************
-Vega SDK User Guide
+VEGA SDK User Guide
 ********************
 
-Vega SDK is a C/C++ platform maintained by C-DAC.Which makes it easy to develop C/C++ Application programs for Vega Processors.The SDK framework is light weight and customizable.
+VEGA SDK is a C/C++ platform maintained by C-DAC.Which makes it easy to develop C/C++ Application programs for VEGA Processors.The SDK framework is light weight and customizable.
 
-C-DAC Vega SDK is available from the `Vega SDK Repository`_.
+C-DAC VEGA SDK is available from the `VEGA SDK Repository`_.
 
-.. _Vega SDK Repository:
+.. _VEGA SDK Repository:
    https://gitlab.com/cdac-vega/vega-sdk
 
 .. toctree::

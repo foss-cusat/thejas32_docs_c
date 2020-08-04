@@ -1,10 +1,10 @@
 *****************
-Vega SoC Overview
+VEGA SoC Overview
 *****************
 
 .. toctree::
    :maxdepth: 2
 
    socoverview/microprocessors
-   socoverview/peripherals
+   socoverview/socdetails
    socoverview/addressmap

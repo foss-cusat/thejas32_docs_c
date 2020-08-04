@@ -1,10 +1,10 @@
-Installing Vega SDK
+Installing VEGA SDK
 ===================
 
 Supported Systems
 -----------------
 
-Vega SDK supports Linux machines only.Currently the Linux distributions that support Vega SDK are :
+VEGA SDK supports Linux machines only.Currently the Linux distributions that support VEGA SDK are :
 
 - Ubuntu 18.04
 - Ubuntu 20.04
@@ -38,12 +38,12 @@ To use this SDK, you will need the following software available on your Linux ma
     
    sudo apt install minicom
 
-- The Vega Tools
+- The VEGA Tools
 
-Install the Vega Tools
+Install the VEGA Tools
 ----------------------
 
-Vega Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities.To Install Vega Tools :
+VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities.To Install VEGA Tools :
 
 .. code-block:: bash
 
@@ -51,10 +51,10 @@ Vega Tools contains necessary RISC-V Toolchains to compile C/C++ programs and ot
    cd vega-tools
    ./setup-env.sh
 
-Install the Vega SDK
+Install the VEGA SDK
 ---------------------
 
-To install Vega SDK :
+To install VEGA SDK :
 
 .. code-block:: bash
 
@@ -74,5 +74,5 @@ If you'd like to update your SDK/Tools to the latest version, goto repspective d
    ./setup-env.sh
 
 .. note::
-   It is recommended to update **Vega Tools** before you update **Vega SDK**.
+   It is recommended to update **VEGA Tools** before you update **VEGA SDK**.
 

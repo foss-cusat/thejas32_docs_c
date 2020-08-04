@@ -19,7 +19,7 @@
 
 # -- Project information -----------------------------------------------------
 
-project = u'Vega'
+project = u'VEGA'
 copyright = u'2020, C-DAC'
 author = u'Centre for Development of Advanced Computing'
 
@@ -88,7 +88,7 @@ html_theme_options = {
 	'logo': 'logo.png',
 	"logo_name": True,
     	"logo_text_align": "center",
-	"description": "Family of Microprocessors",
+	#"description": "Family of Microprocessors",
 }
 
 # Add any paths that contain custom static files (such as style sheets) here,
@@ -110,7 +110,7 @@ html_static_path = ['_static']
 # -- Options for HTMLHelp output ---------------------------------------------
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = 'VegaManualdoc'
+htmlhelp_basename = 'VEGAManualdoc'
 
 
 # -- Options for LaTeX output ------------------------------------------------
@@ -137,7 +137,7 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    (master_doc, 'VegaManual.tex', u'Vega Documentation',
+    (master_doc, 'VEGAManual.tex', u'VEGA Documentation',
      u'CDAC', 'manual'),
 ]
 
@@ -147,7 +147,7 @@ latex_documents = [
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
 man_pages = [
-    (master_doc, 'vegamanual', u'Vega Documentation',
+    (master_doc, 'vegamanual', u'VEGA Documentation',
      [author], 1)
 ]
 
@@ -158,8 +158,8 @@ man_pages = [
 # (source start file, target name, title, author,
 #  dir menu entry, description, category)
 texinfo_documents = [
-    (master_doc, 'VegaManual', u'Vega Documentation',
-     author, 'VegaManual', 'One line description of project.',
+    (master_doc, 'VEGAManual', u'VEGA Documentation',
+     author, 'VEGAManual', 'One line description of project.',
      'Miscellaneous'),
 ]
 

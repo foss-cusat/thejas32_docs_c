@@ -1,14 +1,14 @@
 Board pin mapping
 =================
 
-THEJAS32 (ET 1031) Pin Mapping
+THEJAS32 Pin Mapping
 ------------------------------
 
 .. image:: pinmap/et-1031-pinout.jpg
     :align: center
     :alt: ET 1031 Pin mapping
 
-THEJAS64 (AS 1061) Pin Mapping
+THEJAS64 Pin Mapping
 ------------------------------
 
 .. image:: pinmap/as-1061-pinout.jpg
