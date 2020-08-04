@@ -30,7 +30,7 @@ Select **Eclipse IDE for C/C++ Developers** and click **INSTALL**.After installa
 Opening SDK Projects in Eclipse IDE
 -----------------------------------
 
-- To open your Vega SDK project in Eclipse IDE, goto **File** -> **New** -> **Makefile Project with Exsiting Code** 
+- To open your Vega SDK project in Eclipse IDE, goto **File** -> **New** -> **Makefile Project with Existing Code** 
 
 .. image:: eclipse/eclipse_open_makefile.jpg
     :align: center
