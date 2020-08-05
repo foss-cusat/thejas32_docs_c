@@ -23,7 +23,7 @@ To setup minicom :
 Resetting Target Board
 ----------------------
 
-You coud reset target board buy pressing reset button.You should reset board before every time you upload program to Board.
+You could reset target board by pressing the reset button.You should reset the Board every time before you upload programs to the Board.
 
 Uploading Program to Target Board
 ---------------------------------
