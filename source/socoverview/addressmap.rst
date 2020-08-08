@@ -1,10 +1,16 @@
 Address Maps
 ============
 
-Address Map details goes here.
+THEJAS32 Address Map
+--------------------
+.. csv-table::
+   :file: addressmap/thejus32.csv
+   :class: longtable
+   :header-rows: 1
 
-+----------------------+---------------------------+---------------------------+
-|     Peripheral       |    Base Address Start     |     Base Address Ends     |     
-+======================+===========================+===========================+
-|                      |                           |                           |
-+----------------------+---------------------------+---------------------------+
+THEJAS64 Address Map
+--------------------
+.. csv-table::
+   :file: addressmap/thejus64.csv
+   :class: longtable
+   :header-rows: 1

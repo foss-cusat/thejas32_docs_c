@@ -2,15 +2,25 @@ Board pin mapping
 =================
 
 THEJAS32 Pin Mapping
-------------------------------
+--------------------
 
-.. image:: pinmap/et-1031-pinout.jpg
+.. image:: pinmap/thejus32-pinout.jpg
     :align: center
-    :alt: ET 1031 Pin mapping
+    :alt: Thejus 32 Pin mapping
+
+.. csv-table:: THEJAS 32 Pin Map Table
+   :file: pinmap/thejus32-pinout.csv
+   :class: longtable
+   :header-rows: 1
 
 THEJAS64 Pin Mapping
-------------------------------
+--------------------
 
-.. image:: pinmap/as-1061-pinout.jpg
+.. image:: pinmap/thejus64-pinout.jpg
     :align: center
-    :alt: AS 1061 Pin mapping
+    :alt: Thejus 64 Pin mapping
+
+.. csv-table:: THEJAS 64 Pin Map Table
+   :file: pinmap/thejus64-pinout.csv
+   :class: longtable
+   :header-rows: 1
