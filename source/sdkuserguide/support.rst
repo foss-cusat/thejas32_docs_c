@@ -1,6 +1,8 @@
 Available Hardwares in API
 ==========================
 
+.. index:: API
+
 The supported hardwares in  API can be found under the ``bsp/drivers/`` directory of SDK.
 
 - UART

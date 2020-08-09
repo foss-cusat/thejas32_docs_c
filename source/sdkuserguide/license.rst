@@ -1,6 +1,8 @@
 License
 =======
 
+.. index:: License
+
 The MIT License
 ---------------
 

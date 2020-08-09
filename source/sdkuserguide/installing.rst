@@ -40,6 +40,8 @@ To use this SDK, you will need the following software available on your Linux ma
 
 - The VEGA Tools
 
+.. index:: Install VEGA Tools
+
 Install the VEGA Tools
 ----------------------
 
@@ -51,6 +53,8 @@ VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and ot
    cd vega-tools
    ./setup-env.sh
 
+.. index:: Install VEGA SDK
+
 Install the VEGA SDK
 ---------------------
 
@@ -61,6 +65,8 @@ To install VEGA SDK :
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
    ./setup-env.sh
+
+.. index:: Update VEGA SDK
 
 Updating the SDK/Tools
 ----------------------

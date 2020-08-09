@@ -1,6 +1,8 @@
 Running Program on Target Board
 ===============================
 
+.. index:: Run VEGA SDK Project
+
 Setting Up Serial Device
 ------------------------
 

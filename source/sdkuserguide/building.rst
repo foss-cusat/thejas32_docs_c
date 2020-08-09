@@ -1,6 +1,8 @@
 Building a program
 ==================
 
+.. index:: Build a VEGA SDK Project
+
 Building example programs
 -------------------------
 

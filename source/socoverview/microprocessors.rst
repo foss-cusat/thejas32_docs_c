@@ -5,8 +5,10 @@ C-DAC has successfully completed the design, development and validation of a ser
 
 As part of the *Aatmanirbhar Bharat Swadeshi Microprocessor driven Hardware Challenge*, C-DAC will make available two microprocessor variants and ecosystem for participants to choose based on their requirements and target application.
 
+.. index:: ET 1031
+
 VEGA ET 1031
-------------------
+------------
 
 VEGA ET 1031 is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This Microprocessor can be used as an effective work horse in low power IoT applications The peripherals that are available in this processor are GPIO, Interrupt Controller, Timers, RAM, SPI, UART, I2C, PWM and ADC.
 
@@ -31,9 +33,10 @@ Applications :
 - 8/16-bit applications
 - Industrial networking
 
+.. index:: AS 1061
 
 VEGA AS 1061
-------------------
+------------
 
 VEGA AS 1061, a 64-bit processor with a 6-stage in-order pipeline optimized for high operating frequency and performance. This processor comprises of an efficient branch predictor and Instruction & Data caches and is targeted for applications like IoT devices, motor control, wearable devices, high-performance embedded, consumer electronics and industrial automation. The peripherals that are available in this processor are GPIO, Interrupt Controller, Timers, DDR3 RAM, SPI, UART, I2C, PWM, ADC and Ethernet. 
 

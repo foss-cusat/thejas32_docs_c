@@ -2,6 +2,8 @@
 VEGA SoC Overview
 *****************
 
+.. index:: SoC Overview
+
 .. toctree::
    :maxdepth: 2
 

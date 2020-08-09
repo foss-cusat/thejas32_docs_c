@@ -1,6 +1,8 @@
 Creating a Project
 ==================
 
+.. index:: Create a VEGA SDK Project
+
 It is recommended create an new project by coping any sample projects from ``examples/`` directory. You can also make a new Project by just coping the **MakeFile** only.
 
 Recommended Method : 

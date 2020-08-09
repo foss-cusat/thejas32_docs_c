@@ -2,6 +2,8 @@
 Board Setup
 ************
 
+.. index:: Board Setup
+
 .. toctree::
    :maxdepth: 2
 

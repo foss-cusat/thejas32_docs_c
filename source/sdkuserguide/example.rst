@@ -1,7 +1,9 @@
-Example Programs
+Example Projects
 ================
 
-The example programs can be found under the ``examples/`` directory.
+.. index:: Sample Projects
+
+The example projects can be found under the ``examples/`` directory.
 
 - uart/hello_world
 

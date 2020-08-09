@@ -1,6 +1,8 @@
 Using SDK in IDE (Eclipse)
 ==========================
 
+.. index:: Eclipse with VEGA SDK
+
 Installing Eclipse IDE
 ----------------------
 
