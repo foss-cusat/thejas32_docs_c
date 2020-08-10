@@ -20,13 +20,13 @@ To use this SDK, you will need the following software available on your Linux ma
 
 - GNU Make
 
-.. code-block:: bash
+  .. code-block:: bash
     
    sudo apt install build-essential
 
 - Git
 
-.. code-block:: bash
+  .. code-block:: bash
     
    sudo apt install git
    git config --global user.name "Your Name"
@@ -34,16 +34,16 @@ To use this SDK, you will need the following software available on your Linux ma
 
 - Minicom
 
-.. code-block:: bash
+  .. code-block:: bash
     
    sudo apt install minicom
 
-- The VEGA Tools
+- VEGA Tools
 
 .. index:: Install VEGA Tools
 
-Install the VEGA Tools
-----------------------
+Install VEGA Tools
+------------------
 
 VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities.To Install VEGA Tools :
 
@@ -55,16 +55,29 @@ VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and ot
 
 .. index:: Install VEGA SDK
 
-Install the VEGA SDK
----------------------
+Install VEGA SDK
+----------------
 
-To install VEGA SDK :
+Clone VEGA SDK
 
 .. code-block:: bash
 
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
-   ./setup-env.sh
+
+VEGA SDK supports several development boards.Choose the setup script according to your target development board.  
+
+- For **Arty 35T** (Thejas 32)
+
+  .. code-block:: bash
+
+   ./setup-arty35t.sh
+
+- For **Arty 100T** (Thejas 64)
+
+  .. code-block:: bash
+
+   ./setup-arty100t.sh
 
 .. index:: Update VEGA SDK
 
@@ -77,7 +90,6 @@ If you'd like to update your SDK/Tools to the latest version, goto repspective d
 
    git pull origin master
    git submodule update --init --recursive
-   ./setup-env.sh
 
 .. note::
    It is recommended to update **VEGA Tools** before you update **VEGA SDK**.

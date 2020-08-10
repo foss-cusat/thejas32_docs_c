@@ -1,12 +1,12 @@
-Building a program
+Building a Project
 ==================
 
 .. index:: Build a VEGA SDK Project
 
-Building example programs
+Building example Projects
 -------------------------
 
-To compile an example program, say hello_world
+To compile an example project, say *hello_world*
 
 .. code-block:: bash
 
@@ -20,7 +20,7 @@ If the result is :
     Compiling hello.c
     Build successful!
 
-then your build is sucessfull.After a sucessfull build, an **elf** file, **.bin** file, **.hex** file will be created. 
+then your build is sucessfull.After a sucessfull build, an **elf** file, **.bin** file, **.hex** file will be created in the ``build/`` directory. 
  
 Cleaning a Target Program Build Directory
 -----------------------------------------
