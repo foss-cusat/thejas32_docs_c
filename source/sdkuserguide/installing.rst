@@ -21,16 +21,21 @@ To use this SDK, you will need the following software available on your Linux ma
 - GNU Make
 
   .. code-block:: bash
-    
+  
+   sudo apt update
    sudo apt install build-essential
+
+- GNU Autoconf  
+
+  .. code-block:: bash
+    
+   sudo apt install autoconf
 
 - Git
 
   .. code-block:: bash
     
    sudo apt install git
-   git config --global user.name "Your Name"
-   git config --global user.email "youremail@yourdomain.com"
 
 - Minicom
 

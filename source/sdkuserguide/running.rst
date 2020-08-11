@@ -22,13 +22,28 @@ To setup minicom :
 
    ``minicom -h`` will give you an idea of rest options avilable in minicom.
 
+.. index:: Reset Board
+
 Resetting Target Board
 ----------------------
 
-You could reset target board by pressing the reset button.You should reset the Board every time before you upload programs to the Board.
+You could reset target board by pressing the **reset button**.You should reset the Board every time before you upload programs to the Board.You could find **reset button** of your target board from :ref:`Board pin mapping`.
 
 Uploading Program to Target Board
 ---------------------------------
+
+While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many development boards, each board have unique way of uploading.Follow the steps of your target board.
+
+Arty 35T (Thejas 32)
+""""""""""""""""""""
+Thejas 32 SoC in Arty 35T uses **UART** *(XMODEM protocol)* to upload program.
+
+.. warning::
+    Make sure that board is **reseted** and **minicom** is open before you upload program.
+
+Arty 100T (Thejas 64)
+"""""""""""""""""""""
+Thejas 64 SoC in Arty 100T uses **Ethernet** *(Raw Packet)* to upload program.
 
 .. warning::
     Make sure that you **connected ethernet** cable to board and board is **reseted** before you upload program.

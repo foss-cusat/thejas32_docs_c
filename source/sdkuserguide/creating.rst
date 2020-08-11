@@ -18,4 +18,4 @@ Recommended Method :
 - Use ``make`` command to build your project.
 
 .. note::
-   Please refer example projects for understanding API usage.
+   Please refer :ref:`Example Projects` for understanding API usage.
