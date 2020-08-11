@@ -27,20 +27,37 @@ To setup minicom :
 Resetting Target Board
 ----------------------
 
-You could reset target board by pressing the **reset button**.You should reset the Board every time before you upload programs to the Board.You could find **reset button** of your target board from :ref:`Board pin mapping`.
+You could reset target board by pressing the **reset button**.You should reset the Board every time before you upload programs to the Board.You could find **reset button** of your target board from :ref:`Board pin mapping`.If your reset was corret you will see something like this in terminal :
+
+.. literalinclude:: minicom/bootloader_data.txt
+   :language: bash
+   :emphasize-lines: 11,16
 
 Uploading Program to Target Board
 ---------------------------------
 
-While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many development boards, each board have unique way of uploading.Follow the steps of your target board.
+While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many development boards, each board have unique way of uploading.Follow the steps of your target board. 
 
 Arty 35T (Thejas 32)
 """"""""""""""""""""
 Thejas 32 SoC in Arty 35T uses **UART** *(XMODEM protocol)* to upload program.
 
-.. warning::
-    Make sure that board is **reseted** and **minicom** is open before you upload program.
+#. Set **BOOT SEL** Switch **ON**.Find BOOT SET Switch from :ref:`Board pin mapping`.
 
+#. Open **minicom**, **reset** board and make sure Transfer mode is **UART XMODEM**.
+
+#. use **CTRL+A S** to enter file sending menu and select **xmodem** by pressing **Enter**.
+
+   .. literalinclude:: minicom/file_sending_menu.txt
+      :language: bash
+      :emphasize-lines: 4
+
+#. In the next window, with a **space** select the **.bin** file to be transferred, by pressing **Enter**, transfer process starts.
+
+#. It remains to wait until the process is completed. The screen should display how much data has been transferred.
+
+#. After completing transfer the Program will start to execute.
+ 
 Arty 100T (Thejas 64)
 """""""""""""""""""""
 Thejas 64 SoC in Arty 100T uses **Ethernet** *(Raw Packet)* to upload program.

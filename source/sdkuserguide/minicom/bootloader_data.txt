@@ -1,0 +1,16 @@
+===============================================================
+
+VEGA Series Microprocessors Developed By       : CDAC(T), INDIA
+
+Bootloader, ver 1.0.0 [ Thu Aug  6 11:52:41 IST 2020 #39]
+
+CPU : VEGA ET 1031
+
+ISA : RISC-V [RV32IM]
+
+SoC : THEJAS32
+===============================================================
+
+Transfer mode  : UART XMODEM
+
+IRAM           :  [0x20000 - 0x3FFFF] [128 KB]  

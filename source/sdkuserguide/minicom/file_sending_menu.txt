@@ -1,0 +1,7 @@
++-[Upload]--+
+| zmodem    |
+| ymodem    |
+|>xmodem<   |
+| kermit    |
+| ascii     |
++-----------+
