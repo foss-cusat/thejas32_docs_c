@@ -16,8 +16,8 @@ Vivado labtools
 
    .. code-block:: bash
 
-      cd *2020.1*/data/xicom/cable_drivers/lin64/install_script/install_drivers
-      sudo ./install_drivers
+     cd 2018.3/data/xicom/cable_drivers/lin64/install_script/install_drivers
+     sudo ./install_drivers
 
 - Add **vivado labtools** bin directory path *(Eg :-/home/user/Vivado_Lab/2018.3/bin/)* to **VEGA_VIVADO_PATH** variable.
 
