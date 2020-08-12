@@ -44,7 +44,7 @@ For this use the scripts the user only have to use the **mcs_upload** script, ju
 
 - Download the zip file from the site
 
-- Extract it anywhere and move inside the folder ""
+- Extract it anywhere and move inside the folder "vega-tools/utils/boards/**your_target_board**/"
 
 - After the above step is done, in the terminal call **mcs_upload.sh**. This will automatically start programming the FLASH with the given **.mcs** file (in the same location).
 
@@ -59,9 +59,9 @@ For given MCS file and program to be embedded in FLASH
 
 For this use the scripts the user only have to use the **data_upload script**, just follow the steps below :
 
-- Download the zip file from the site
+- Download the zip file from the site.
 
-- Extract it anywhere and move inside the folder "" 
+- Extract it anywhere and move inside the folder "vega-tools/utils/boards/**your_target_board**/". 
 
 - After this copy your program file **.bin** to the same folder.
 
