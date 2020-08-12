@@ -36,13 +36,24 @@ You could reset target board by pressing the **reset button**.You should reset t
 Uploading Program to Target Board
 ---------------------------------
 
-While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many development boards, each board have unique way of uploading.Follow the steps of your target board. 
+While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many methods for uploading program.Follow the method supported by your target board.Upload mode is set using **BOOT SEL** Switch.Find BOOT SEL Switch from :ref:`Board pin mapping`.
 
-Thejas 32 (Arty 35T)
-""""""""""""""""""""
-Thejas 32 SoC in Arty 35T uses **UART** *(XMODEM protocol)* to upload program.
++-----------------------------+-----------------------+----------------------------------+
+| Thejas 32 (Arty 35T)        | BOOT SEL ON           | :ref:`Uploading Using UART`      |
+|                             +-----------------------+----------------------------------+          
+|                             | BOOT SEL OFF          | :ref:`Uploading To Flash`        |
++-----------------------------+-----------------------+----------------------------------+
+| Thejas 64 (Arty 100T)       |                       | :ref:`Uploading Using Ethernet`  |
+|                             +-----------------------+----------------------------------+
+|                             | BOOT SEL ON           | :ref:`Uploading Using UART`      |
+|                             +-----------------------+----------------------------------+
+|                             | BOOT SEL OFF          |  :ref:`Uploading To Flash`       |
++-----------------------------+-----------------------+----------------------------------+
 
-#. Set **BOOT SEL** Switch **ON**.Find BOOT SET Switch from :ref:`Board pin mapping`.
+Uploading Using UART
+^^^^^^^^^^^^^^^^^^^^
+
+Uploading using **UART** method uses **XMODEM protocol** to upload program.
 
 #. Open **minicom**, **reset** board and make sure Transfer mode is **UART XMODEM**.
 
@@ -58,30 +69,42 @@ Thejas 32 SoC in Arty 35T uses **UART** *(XMODEM protocol)* to upload program.
 
 #. After completing transfer the Program will start to execute.
  
-Thejas 64 (Arty 100T)
-"""""""""""""""""""""
-Thejas 64 SoC in Arty 100T uses **Ethernet** *(Raw Packet)* to upload program.
+Uploading Using Ethernet
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
 .. warning::
     Make sure that you **connected ethernet** cable to board and board is **reseted** before you upload program.
 
-You could upload program to target board ``make`` command.We use ethernet to upload program to Board.To upload program goto progam directory and open in Termial and :
+#. Open **minicom**, **reset** board and make sure Transfer mode is **ETHERNET**.
 
-.. code-block:: bash
+#. You could upload program to target board using ``make`` command.To upload program use :
 
-   make upload
+   .. code-block:: bash
 
-If the file was uploaded sucessfully, then you will see something like this in terminal :
+      make upload
 
-.. code-block:: bash
+#. If the file was uploaded sucessfully, then you will see something like this in terminal :
+
+   .. code-block:: bash
    
-   Sat Jul 18 23:16:27 IST 2020
-   No of files :1
-   address 1 : 0x80000000 [ bbl.bin ]
-   entry : 0x80000000
-   Mac : a02201018e
-   Total files :1
-   File : bbl.bin
-   Read count 7076644 
-   ..........File checksum: 16ab1ad5 
+      Sat Jul 18 23:16:27 IST 2020
+      No of files :1
+      address 1 : 0x80000000 [ bbl.bin ]
+      entry : 0x80000000
+      Mac : a02201018e
+      Total files :1
+      File : bbl.bin
+      Read count 7076644 
+      ..........File checksum: 16ab1ad5 
+
+Uploading To Flash
+^^^^^^^^^^^^^^^^^^
+
+This method can be used for **stand alone** applications.There the program saved in FLASH memory.You could upload program to target board using ``make`` command.To upload program use :
+
+.. code-block:: bash
+
+   make flash_upload
 

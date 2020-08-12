@@ -22,33 +22,8 @@ The basic connection of the board prior to the advanced usage (while using separ
 
 This connector’s primary function is to provide power to the board as well as to act as a programming interface (via FTDI FT2232H). In our design this connector also serves as primary UART (UART0) (unless the user designates the UART function to any of the other two available ones). Once the board gets powered there will be 2 LED indications (LD8 and LD11). Once FPGA is programmed there will be two other LED indications (LD4 and LD3) (since FLASH programming is faster all the specified). Always make sure that the position of Slide switch SW3 is ON (refer :ref:`Board pin mapping`.)
 
-Board Prerequisites
-^^^^^^^^^^^^^^^^^^^
-
-Vivado lab tools
-""""""""""""""""
-
-- First the user has to create a `Free Xilinx Account`_.
-
-- Once the account is created login and download **vivado labtools** *(full version not required)* and install.
-
-- For details about installation refer  `Vivado labtools installation video`_.
-
 .. _Arty A7 Power Supplies:
    https://reference.digilentinc.com/reference/programmable-logic/arty-a7/reference-manual#power_supplies
-
-.. _Free Xilinx Account:
-   https://www.xilinx.com/registration/create-account.html
-
-.. _Vivado labtools installation video:
-   https://www.youtube.com/
-
-Program scripts
-"""""""""""""""
-
-- mcs_upload
-
-- data_upload
 
 Default mode
 ^^^^^^^^^^^^
@@ -71,9 +46,7 @@ For this use the scripts the user only have to use the **mcs_upload** script, ju
 
 - Extract it anywhere and move inside the folder ""
 
-- In the folder user will find install_dir.txt file which would be empty. Copy the path of vivado bin directory in the .txt file, Eg :-*/home/user/Vivado_Lab/2020.1/bin/* (the name of the directory may vary according to the system, user just need to make the bin directory pointed contains vivado_lab script)
-
-- After the above step is done, in the terminal call **./mcs_upload.sh**. This will automatically start programming the FLASH with the given **.mcs** file (in the same location).
+- After the above step is done, in the terminal call **mcs_upload.sh**. This will automatically start programming the FLASH with the given **.mcs** file (in the same location).
 
 - Always press the PROG button for board reset after programming FLASH
 
@@ -90,11 +63,9 @@ For this use the scripts the user only have to use the **data_upload script**, j
 
 - Extract it anywhere and move inside the folder "" 
 
-- In the folder user will find install_dir.txt file which would be empty. Copy the path of vivado bin directory in the .txt file, Eg :-*/home/user/Vivado_Lab/2020.1/bin/*  (the name of the directory may vary according to the system, user just need to make the bin directory pointed contains vivado_lab script).
-
 - After this copy your program file **.bin** to the same folder.
 
-- After the above step is done, in the terminal call **./data_upload.sh**. This will automatically start programming the FLASH with the given .mcs file (in the same location)
+- After the above step is done, in the terminal call **data_upload.sh**. This will automatically start programming the FLASH with the given .mcs file (in the same location)
 
 - Always press the PROG button for board reset after programming FLASH
 
