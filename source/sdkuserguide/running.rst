@@ -6,21 +6,20 @@ Running Program on Target Board
 Setting Up Serial Device
 ------------------------
 
-Since we use ``uart0`` as stdout and stdin, we need to setup the serial device.Here we use Linux program ``minicom`` for serial communication, But you could use any serial communication programs like ``python-serial``.
+We are using Linux program ``minicom`` for serial communication, But you could use any serial communication programs like ``python-serial``.
 
+.. note::
+   Make sure that the board is connected to the host PC via micro USB cable. Also ensure that you use the correct **serial device**! In most cases it would be ``/dev/ttyUSB1``.
+   
+   minicom -h`` will give you an idea of rest options avilable in minicom.
+   
 To setup minicom :
+
 
 .. code-block:: bash
 
-   sudo minicom -D /dev/ttyUSB0 -b 115200 
-
-- **-D** option is used to specify serial device.
-- **-b** option is used to specify baudrate.
-
-.. note::
-   Make sure that you use the correct **serial device**! In most cases it would be ``/dev/ttyUSB0``.
-
-   ``minicom -h`` will give you an idea of rest options avilable in minicom.
+   sudo minicom thejas32 
+  
 
 .. index:: Reset Board
 

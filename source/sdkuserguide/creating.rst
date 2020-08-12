@@ -7,7 +7,7 @@ It is recommended create an new project by coping any sample projects from ``exa
 
 Recommended Method : 
 
-- Copy any example poject and rename, say *your_custom_project*.
+- Copy any example project and rename, say *your_custom_project*.
 
 - Remove all **.c** and **.h** files in  *your_custom_project*.
 

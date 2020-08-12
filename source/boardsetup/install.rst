@@ -8,18 +8,31 @@ Vivado labtools
 
 - First the user has to create a `Free Xilinx Account`_.
 
-- Once the account is created login and download `Vivado labtools 2018.3`_ *(full version not required)* and install.
-
-- For details about installation refer  `Vivado labtools installation video`_.
-
-- Install the Xilinx cable drivers.Goto **vivado labtools**  installation directory and
+- Once the account is created login and download `Vivado labtools 2018.3`_ *(full version not required)* , extract the package and install as follows.
 
    .. code-block:: bash
 
-     cd 2018.3/data/xicom/cable_drivers/lin64/install_script/install_drivers
+     cd Xilinx_Vivado_Lab_Lin_2018.3_1207_2324
+     ./xsetup
+
+- For details about installation refer  `Vivado labtools installation video`_.
+
+- Install the Xilinx cable drivers.Goto **Vivado_Lab**  installation directory and
+
+   .. code-block:: bash
+
+     cd Vivado_Lab/2018.3/data/xicom/cable_drivers/lin64/install_script/install_drivers
      sudo ./install_drivers
 
-- Add **vivado labtools** bin directory path *(Eg :-/home/user/Vivado_Lab/2018.3/bin/)* to **VEGA_VIVADO_PATH** variable.
+
+.. note::
+   WARNING: Cable(s) on the system must be unplugged then plugged back in order for the driver scripts to update the cables.
+
+- Add **vivado labtools** main directory path *(Eg :-/home/user/Vivado_Lab)* to **VEGA_VIVADO_PATH** variable.
+
+   .. code-block:: bash
+
+    export VEGA_VIVADO_PATH=/home/user/Vivado_Lab
 
 .. _Free Xilinx Account:
    https://www.xilinx.com/registration/create-account.html
