@@ -38,7 +38,7 @@ Uploading Program to Target Board
 
 While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many development boards, each board have unique way of uploading.Follow the steps of your target board. 
 
-Arty 35T (Thejas 32)
+Thejas 32 (Arty 35T)
 """"""""""""""""""""
 Thejas 32 SoC in Arty 35T uses **UART** *(XMODEM protocol)* to upload program.
 
@@ -58,7 +58,7 @@ Thejas 32 SoC in Arty 35T uses **UART** *(XMODEM protocol)* to upload program.
 
 #. After completing transfer the Program will start to execute.
  
-Arty 100T (Thejas 64)
+Thejas 64 (Arty 100T)
 """""""""""""""""""""
 Thejas 64 SoC in Arty 100T uses **Ethernet** *(Raw Packet)* to upload program.
 
