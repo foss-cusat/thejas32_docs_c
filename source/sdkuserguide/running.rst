@@ -11,7 +11,7 @@ We are using Linux program ``minicom`` for serial communication, But you could u
 .. note::
    Make sure that the board is connected to the host PC via micro USB cable. Also ensure that you use the correct **serial device**! In most cases it would be ``/dev/ttyUSB1``.
    
-   minicom -h`` will give you an idea of rest options avilable in minicom.
+   ``minicom -h`` will give you an idea of rest options avilable in minicom.
    
 To setup minicom :
 
