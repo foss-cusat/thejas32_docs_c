@@ -8,7 +8,7 @@ Vivado Lab Edition
 
 - First the user has to create a `Free Xilinx Account`_.
 
-- Once the account is created login and download `Vivado Lab Edition 2018.3`_ *(full version not required)*, extract the package and install as follows.
+- Once the account is created, login and download `Vivado Lab Edition 2018.3`_ *(full version not required)*, extract the package and install as follows.
 
    .. code-block:: bash
 
@@ -37,10 +37,10 @@ Vivado Lab Edition
 .. _Free Xilinx Account:
    https://www.xilinx.com/registration/create-account.html
 
-.. _Vivado labtools installation video:
+.. _Vivado Lab Edition installation video:
    https://www.youtube.com/watch?v=yHX5WnjVUH4
 
-.. _Vivado labtools 2018.3:
+.. _Vivado Lab Edition 2018.3:
    https://www.xilinx.com/member/forms/download/xef-vivado.html?filename=Xilinx_Vivado_Lab_Lin_2018.3_1207_2324.tar.gz
 
 VEGA Tools
