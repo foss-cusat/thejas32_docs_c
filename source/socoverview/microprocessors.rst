@@ -1,7 +1,7 @@
 Microprocessors
 ===============
 
-C-DAC has successfully completed the design, development and validation of a series of 32-bit /64-bit Single and Multi-core superscalar Out-of-Order high performance processors based on the open source RISC-V Instruction Set Architecture with Multilevel Caches, Memory Management Unit and Coherent Interconnect. C-DAC has also integrated a wide range of Silicon proven system and peripheral IPs and has successfully ported the SoCs on FPGA boards, booted Linux/ FreeRTOS, run various applications and verified the performance with standard benchmarks. The complete software ecosystem comprising of the Board Support Packages, SDK with integrated tool chain, IDE plug-ins and Debugger for development, testing and debugging is also available.
+C-DAC has successfully completed the design, development and validation of a series of 32-bit /64-bit Single and Multi-core superscalar out-of-order high performance processors based on the open source RISC-V Instruction Set Architecture with multilevel Caches, Memory Management Unit and Coherent Interconnect. C-DAC has also integrated a wide range of silicon proven system and peripheral IPs and has successfully ported the SoCs on FPGA boards, booted Linux/ FreeRTOS, run various applications and verified the performance with standard benchmarks. The complete software ecosystem comprising of the Board Support Packages, SDK with integrated tool chain, IDE plug-ins and Debugger for development, testing and debugging is also available.
 
 .. index:: ET1031
 

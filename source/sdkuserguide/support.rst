@@ -7,20 +7,20 @@ The supported hardwares in  API can be found under the ``bsp/drivers/`` director
 
 - UART
 
-  - uart related API functions are defined in ``uart/``.
+  - UART related API functions are defined in ``uart/``.
 
 - SPI
 
-  - spi related API functions are defined in ``spi/``.
+  - SPI related API functions are defined in ``spi/``.
 
 - I2C
 
-  - i2c related API functions are defined in ``i2c/``.
+  - I2C related API functions are defined in ``i2c/``.
 
 - GPIO
 
-  - gpio related API functions are defined in ``gpio/``.
+  - GPIO related API functions are defined in ``gpio/``.
 
 - TIMER
 
-  - timer related API functions are defined in ``timer/``.
+  - TIMER related API functions are defined in ``timer/``.

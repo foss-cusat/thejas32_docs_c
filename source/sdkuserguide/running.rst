@@ -76,7 +76,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 .. warning::
     Make sure that you **connected ethernet** cable to board and board is **reset** before you upload program.
 
-#. Open **minicom**, **reset** board and make sure Transfer mode is **ETHERNET**.
+#. Open **minicom**, **reset** board and make sure Transfer mode is **Ethernet**.
 
 #. You could upload program to target board using ``make`` command. To upload program use :
 
