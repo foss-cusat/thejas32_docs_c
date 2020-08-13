@@ -1,21 +1,21 @@
 Tools Installation
 ==================
 
-.. index::Vivado labtools installation
+.. index::Vivado Lab Edition installation
 
-Vivado labtools
----------------
+Vivado Lab Edition
+------------------
 
 - First the user has to create a `Free Xilinx Account`_.
 
-- Once the account is created login and download `Vivado labtools 2018.3`_ *(full version not required)* , extract the package and install as follows.
+- Once the account is created login and download `Vivado Lab Edition 2018.3`_ *(full version not required)*, extract the package and install as follows.
 
    .. code-block:: bash
 
      cd Xilinx_Vivado_Lab_Lin_2018.3_1207_2324
      ./xsetup
 
-- For details about installation refer  `Vivado labtools installation video`_.
+- For details about installation refer  `Vivado Lab Edition installation video`_.
 
 - Install the Xilinx cable drivers. Goto **Vivado_Lab**  installation directory and
 
@@ -26,9 +26,9 @@ Vivado labtools
 
 
 .. note::
-   WARNING: Cable(s) on the system must be unplugged then plugged back in order for the driver scripts to update the cables.
+   WARNING: Cable(s) on the system must be unplugged and then plugged back, in order for the driver scripts to update the cables.
 
-- Add **vivado labtools** main directory path *(Eg :-/home/user/Vivado_Lab)* to **VEGA_VIVADO_PATH** variable.
+- Add **Vivado Lab Edition** main directory path *(Eg :-/home/user/Vivado_Lab)* to **VEGA_VIVADO_PATH** variable.
 
    .. code-block:: bash
 
@@ -45,4 +45,4 @@ Vivado labtools
 
 VEGA Tools
 ----------
- refer :ref:`Install VEGA Tools`.
+ Refer :ref:`Install VEGA Tools`.

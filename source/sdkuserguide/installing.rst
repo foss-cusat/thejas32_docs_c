@@ -73,13 +73,13 @@ Clone VEGA SDK
 
 VEGA SDK supports several development boards. Choose the setup script according to your target development board.  
 
-- For **Thejas 32** (Arty 35T)
+- For **THEJAS 32** (Arty 35T)
 
   .. code-block:: bash
 
    ./setup-thejas32.sh
 
-- For **Thejas 64** (Arty 100T)
+- For **THEJAS 64** (Arty 100T)
 
   .. code-block:: bash
 
@@ -90,7 +90,7 @@ VEGA SDK supports several development boards. Choose the setup script according 
 Updating the SDK/Tools
 ----------------------
 
-If you'd like to update your SDK/Tools to the latest version, goto repspective directory and :
+If you'd like to update your SDK/Tools to the latest version, go to respective directory and :
 
 .. code-block:: bash
 

@@ -1,7 +1,7 @@
 Programming FPGA Con​figuration Flash​
 ======================================
 
-This method should only be followed if there is change in the **.mcs** file provided by the organization.
+This method should only be followed if there is change in the **.mcs** file.
 
 #. Download the zip file from the site / or use the mcs emailed directly.
 
