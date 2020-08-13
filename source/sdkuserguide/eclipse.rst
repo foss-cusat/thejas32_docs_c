@@ -25,8 +25,7 @@ The name of downloaded file will be ``eclipse-inst-linux64.tar.gz``. Extract the
 Select **Eclipse IDE for C/C++ Developers** and click **INSTALL**. After installation to Open Eclipse go to installation directory 
 
 .. code-block:: bash
-    
-  cd eclipse
+     
   ./eclipse
 
 Opening SDK Projects in Eclipse IDE
