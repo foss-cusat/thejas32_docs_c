@@ -57,6 +57,7 @@ VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and ot
    git clone https://gitlab.com/cdac-vega/vega-tools.git
    cd vega-tools
    ./setup-env.sh
+   cd ..
 
 .. index:: Install VEGA SDK
 
