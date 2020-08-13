@@ -3,12 +3,12 @@ Microprocessors
 
 C-DAC has successfully completed the design, development and validation of a series of 32-bit /64-bit Single and Multi-core superscalar Out-of-Order high performance processors based on the open source RISC-V Instruction Set Architecture with Multilevel Caches, Memory Management Unit and Coherent Interconnect. C-DAC has also integrated a wide range of Silicon proven system and peripheral IPs and has successfully ported the SoCs on FPGA boards, booted Linux/ FreeRTOS, run various applications and verified the performance with standard benchmarks.The complete software ecosystem comprising of the Board Support Packages, SDK with integrated tool chain, IDE plug-ins and Debugger for development, testing and debugging is also available.
 
-.. index:: ET 1031
+.. index:: ET1031
 
-VEGA ET 1031
+VEGA ET1031
 ------------
 
-VEGA ET 1031 is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This Microprocessor can be used as an effective work horse in low power IoT applications.
+VEGA ET1031 is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This Microprocessor can be used as an effective work horse in low power IoT applications.
 
 Key features :
 
@@ -31,12 +31,12 @@ Applications :
 - 8/16-bit applications
 - Industrial networking
 
-.. index:: AS 1061
+.. index:: AS1061
 
-VEGA AS 1061
+VEGA AS1061
 ------------
 
-VEGA AS 1061, a 64-bit processor with a 6-stage in-order pipeline optimized for high performance. This processor comprises of an efficient branch predictor and Instruction & Data caches and is targeted for applications like IoT devices, motor control, wearable devices, high-performance embedded, consumer electronics and industrial automation.
+VEGA AS1061, a 64-bit processor with a 6-stage in-order pipeline optimized for high performance. This processor comprises of an efficient branch predictor and Instruction & Data caches and is targeted for applications like IoT devices, motor control, wearable devices, high-performance embedded, consumer electronics and industrial automation.
 
 Key features :
 
