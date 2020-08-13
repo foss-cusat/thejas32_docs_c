@@ -26,7 +26,7 @@ THEJAS32 is a SoC based on VEGA ET1031 Microprocessor which is a small and effic
 +------------------+------------------+
 
 .. note::
-    GPIO 0- GPIO 12 support external interrupts
+    GPIO0 - GPIO12 support external interrupts
 
 THEJAS64 SoC
 ------------
@@ -55,4 +55,4 @@ THEJAS64 is a SoC based on VEGA AS1061 Microprocessor which is a 64-bit 6-stage 
 +------------------+------------------+
 
 .. note::
-    GPIO 0- GPIO 12 support external interrupts
+    GPIO0 - GPIO12 support external interrupts
