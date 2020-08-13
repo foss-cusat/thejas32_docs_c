@@ -35,7 +35,7 @@ You could reset target board by pressing the **reset button**. You should reset 
 Uploading Program to Target Board
 ---------------------------------
 
-While uploading, we are trasferring the **.bin** file to the target board and executing that file on target board. VEGA SDK supports many methods for uploading program. Follow the method supported by your target board. Upload mode is set using **BOOT SEL** Switch. Find BOOT SEL Switch from :ref:`Board pin mapping`.
+While uploading, we are transferring the **.bin** file to the target board and executing that file on target board. VEGA SDK supports many methods for uploading program. Follow the method supported by your target board. Upload mode is set using **BOOT SEL** Switch. Find BOOT SEL Switch from :ref:`Board pin mapping`.
 
 +-----------------------------+-----------------------+----------------------------------+
 | THEJAS 32 (Arty 35T)        | BOOT SEL ON           | :ref:`Uploading Using UART`      |
