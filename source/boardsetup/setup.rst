@@ -17,7 +17,7 @@ The basic connection of the board prior to the advanced usage (while using separ
     :align: center
     :alt: Micro USB Connection
 
-This connector’s primary function is to provide power to the board as well as to act as a programming interface (via FTDI FT2232H). In our design this connector also serves as primary UART (UART0). Once the board gets powered there will be 2 LED indications (LD8 and LD11). Once FPGA is programmed there will be two other LED indications (LD4 and LD3) (since FLASH programming is faster all the specified). Always make sure that the position of Slide switch SW3 is ON (refer :ref:`Board pin mapping`.)
+This connector’s primary function is to provide power to the board as well as to act as a programming interface (via FTDI FT2232H). In our design this connector also serves as primary UART (UART0). Once the board gets powered there will be 2 LED indications (LD8 and LD11). Once FPGA is programmed LED, LD4 will blink. Always make sure that the position of Slide switch SW3 is ON (refer :ref:`Board pin mapping`.)
 
 If everything is correct then user can see the bootloader in the UART terminal (refer :ref:`Setting Up Serial Device`). The program from the user can be sent by referring :ref:`Uploading Program to Target Board`.
 

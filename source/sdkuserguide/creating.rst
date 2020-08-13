@@ -3,7 +3,7 @@ Creating a Project
 
 .. index:: Create a VEGA SDK Project
 
-It is recommended create an new project by copying any sample projects from ``examples/`` directory. You can also make a new Project by just copying the **MakeFile** only.
+It is recommended to create a new project by copying any sample projects from ``examples/`` directory. You can also make a new Project by just copying the **MakeFile** only.
 
 Recommended Method : 
 
