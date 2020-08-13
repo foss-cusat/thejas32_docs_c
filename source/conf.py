@@ -19,7 +19,7 @@
 
 # -- Project information -----------------------------------------------------
 
-project = u'VEGA'
+project = u'VEGA Processor'
 copyright = u'2020, C-DAC'
 author = u'Centre for Development of Advanced Computing'
 
