@@ -36,7 +36,7 @@ Applications :
 VEGA AS 1061
 ------------
 
-VEGA AS 1061, a 64-bit processor with a 6-stage in-order pipeline optimized for high operating frequency and performance. This processor comprises of an efficient branch predictor and Instruction & Data caches and is targeted for applications like IoT devices, motor control, wearable devices, high-performance embedded, consumer electronics and industrial automation.
+VEGA AS 1061, a 64-bit processor with a 6-stage in-order pipeline optimized for high performance. This processor comprises of an efficient branch predictor and Instruction & Data caches and is targeted for applications like IoT devices, motor control, wearable devices, high-performance embedded, consumer electronics and industrial automation.
 
 Key features :
 

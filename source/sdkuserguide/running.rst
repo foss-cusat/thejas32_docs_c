@@ -6,12 +6,12 @@ Running Program on Target Board
 Setting Up Serial Device
 ------------------------
 
-We are using Linux program ``minicom`` for serial communication, But you could use any serial communication programs like ``python-serial``.
+We are using Linux program ``minicom`` for serial communication. You could use any serial communication programs like ``python-serial``.
 
 .. note::
    Make sure that the board is connected to the host PC via micro USB cable. Also ensure that you use the correct **serial device**! In most cases it would be ``/dev/ttyUSB1``.
    
-   ``minicom -h`` will give you an idea of rest options avilable in minicom.
+   ``minicom -h`` will give you an idea of options avilable in minicom.
    
 To setup minicom :
 
@@ -26,7 +26,7 @@ To setup minicom :
 Resetting Target Board
 ----------------------
 
-You could reset target board by pressing the **reset button**.You should reset the Board every time before you upload programs to the Board.You could find **reset button** of your target board from :ref:`Board pin mapping`.If your reset was corret you will see something like this in terminal :
+You could reset target board by pressing the **reset button**.You should reset the Board every time before you upload programs to the Board.You could find **reset button** of your target board from :ref:`Board pin mapping`. If your reset was correct you will see something like this in terminal :
 
 .. literalinclude:: minicom/bootloader_data.txt
    :language: bash
@@ -35,7 +35,7 @@ You could reset target board by pressing the **reset button**.You should reset t
 Uploading Program to Target Board
 ---------------------------------
 
-While uploading, we are trasfering the **.bin** file to the target board and executing that file on target board.Since VEGA SDK support many methods for uploading program.Follow the method supported by your target board.Upload mode is set using **BOOT SEL** Switch.Find BOOT SEL Switch from :ref:`Board pin mapping`.
+While uploading, we are trasferring the **.bin** file to the target board and executing that file on target board. VEGA SDK supports many methods for uploading program.Follow the method supported by your target board. Upload mode is set using **BOOT SEL** Switch. Find BOOT SEL Switch from :ref:`Board pin mapping`.
 
 +-----------------------------+-----------------------+----------------------------------+
 | Thejas 32 (Arty 35T)        | BOOT SEL ON           | :ref:`Uploading Using UART`      |
@@ -56,7 +56,7 @@ Uploading using **UART** method uses **XMODEM protocol** to upload program.
 
 #. Open **minicom**, **reset** board and make sure Transfer mode is **UART XMODEM**.
 
-#. use **CTRL+A S** to enter file sending menu and select **xmodem** by pressing **Enter**.
+#. Use **CTRL+A S** to enter file sending menu and select **xmodem** by pressing **Enter**.
 
    .. literalinclude:: minicom/file_sending_menu.txt
       :language: bash
@@ -64,7 +64,7 @@ Uploading using **UART** method uses **XMODEM protocol** to upload program.
 
 #. In the next window, with a **space** select the **.bin** file to be transferred, by pressing **Enter**, transfer process starts.
 
-#. It remains to wait until the process is completed. The screen should display how much data has been transferred.
+#. Wait until the process is completed. The screen should display how much data has been transferred.
 
 #. After completing transfer the Program will start to execute.
  
@@ -74,7 +74,7 @@ Uploading Using Ethernet
 Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
 .. warning::
-    Make sure that you **connected ethernet** cable to board and board is **reseted** before you upload program.
+    Make sure that you **connected ethernet** cable to board and board is **reset** before you upload program.
 
 #. Open **minicom**, **reset** board and make sure Transfer mode is **ETHERNET**.
 
@@ -84,7 +84,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
       make upload
 
-#. If the file was uploaded sucessfully, then you will see something like this in terminal :
+#. If the file was uploaded sucessfully, then you will see the following message in terminal :
 
    .. code-block:: bash
    
@@ -101,7 +101,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 Uploading To Flash
 ^^^^^^^^^^^^^^^^^^
 
-This method can be used for **stand alone** applications.There the program saved in FLASH memory.You could upload program to target board using ``make`` command.To upload program use :
+This method can be used for **stand alone** applications. Here the program is saved in FLASH memory. You could upload program to FLASH memory in target board using ``make`` command. To upload program use :
 
 .. code-block:: bash
 
