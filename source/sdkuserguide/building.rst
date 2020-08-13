@@ -25,7 +25,7 @@ If your ``make`` command end like following,
        text	   data	    bss	    dec	    hex	filename
        9352	     24	      0	   9376	   24a0	build/hello.elf
 
-then your build is sucessfull. After a sucessfull build, an **elf** file, **.bin** file, **.dump** file and a **.hex** file will be created in the ``build/`` directory. **.dump** file contains your program in assembly form. 
+then your build is successful. After a successful build, an **elf** file, **.bin** file, **.dump** file and a **.hex** file will be created in the ``build/`` directory. **.dump** file contains your program in assembly form. 
  
 Cleaning a Target Program Build Directory
 -----------------------------------------
