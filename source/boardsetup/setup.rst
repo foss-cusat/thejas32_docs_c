@@ -13,9 +13,11 @@ Basic connection
 
 The basic connection of the board prior to the advanced usage (while using separate connections from GPIO’s or voltage pins to other modules) can be observed in the image attached. As seen from the following figure user needs to connect a micro USB to the connector J10.
 
-.. image:: arty-7/usb-power.jpg
+.. thumbnail:: arty-7/usb-power.jpg
     :align: center
     :alt: Micro USB Connection
+    :width: 500px
+    :title: Micro USB Connection.
 
 This connector’s primary function is to provide power to the board as well as to act as a programming interface (via FTDI FT2232H). In our design this connector also serves as primary UART (UART0). Once the board gets powered there will be 2 LED indications (LD8 and LD11). Once FPGA is programmed LED, LD4 will blink. Always make sure that the position of Slide switch SW3 is ON (refer :ref:`Board pin mapping`.)
 

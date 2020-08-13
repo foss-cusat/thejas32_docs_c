@@ -4,9 +4,10 @@ Board pin mapping
 THEJAS32 Pin Mapping
 --------------------
 
-.. image:: pinmap/thejus32-pinout.jpg
+.. thumbnail:: pinmap/thejus32-pinout.jpg
     :align: center
     :alt: Thejus 32 Pin mapping
+    :title: Thejus 32 Pin mapping.
 
 .. csv-table:: THEJAS 32 Pin Map Table
    :file: pinmap/thejus32-pinout.csv
@@ -16,9 +17,10 @@ THEJAS32 Pin Mapping
 THEJAS64 Pin Mapping
 --------------------
 
-.. image:: pinmap/thejus64-pinout.jpg
+.. thumbnail:: pinmap/thejus64-pinout.jpg
     :align: center
     :alt: Thejus 64 Pin mapping
+    :title: Thejus 64 Pin mapping.
 
 .. csv-table:: THEJAS 64 Pin Map Table
    :file: pinmap/thejus64-pinout.csv
