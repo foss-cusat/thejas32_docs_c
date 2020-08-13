@@ -62,7 +62,7 @@ Uploading using **UART** method uses **XMODEM protocol** to upload program.
       :language: bash
       :emphasize-lines: 4
 
-#. In the next window, with a **space** select the **.bin** file to be transferred, by pressing **Enter**, transfer process starts.
+#. In the next window, with **space bar** select the **.bin** file to be transferred, by pressing **Enter**, transfer process starts.
 
 #. Wait until the process is completed. The screen should display how much data has been transferred.
 
@@ -84,7 +84,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
       make upload
 
-#. If the file was uploaded sucessfully, then you will see the following message in terminal :
+#. If the file was uploaded successfully, then you will see the following message in terminal :
 
    .. code-block:: bash
    
@@ -101,7 +101,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 Uploading To Flash
 ^^^^^^^^^^^^^^^^^^
 
-This method can be used for **stand alone** applications. Here the program is saved in FLASH memory. You could upload program to FLASH memory in target board using ``make`` command. To upload program use :
+This method can be used for **standalone** applications. Here the program is saved in FLASH memory. You could upload program to FLASH memory in target board using ``make`` command. To upload program use :
 
 .. code-block:: bash
 
