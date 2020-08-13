@@ -17,7 +17,7 @@ Vivado labtools
 
 - For details about installation refer  `Vivado labtools installation video`_.
 
-- Install the Xilinx cable drivers.Goto **Vivado_Lab**  installation directory and
+- Install the Xilinx cable drivers. Goto **Vivado_Lab**  installation directory and
 
    .. code-block:: bash
 

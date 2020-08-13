@@ -4,7 +4,7 @@ Installing VEGA SDK
 Supported Systems
 -----------------
 
-VEGA SDK supports Linux machines only.Currently the Linux distributions that support VEGA SDK are :
+VEGA SDK supports Linux machines only. Currently the Linux distributions that support VEGA SDK are :
 
 - Ubuntu 18.04
 - Ubuntu 20.04
@@ -50,7 +50,7 @@ To use this SDK, you will need the following software available on your Linux ma
 Install VEGA Tools
 ------------------
 
-VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities.To Install VEGA Tools :
+VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities. To Install VEGA Tools :
 
 .. code-block:: bash
 
@@ -71,7 +71,7 @@ Clone VEGA SDK
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
 
-VEGA SDK supports several development boards.Choose the setup script according to your target development board.  
+VEGA SDK supports several development boards. Choose the setup script according to your target development board.  
 
 - For **Thejas 32** (Arty 35T)
 

@@ -26,7 +26,7 @@ To setup minicom :
 Resetting Target Board
 ----------------------
 
-You could reset target board by pressing the **reset button**.You should reset the Board every time before you upload programs to the Board.You could find **reset button** of your target board from :ref:`Board pin mapping`. If your reset was correct you will see something like this in terminal :
+You could reset target board by pressing the **reset button**. You should reset the Board every time before you upload programs to the Board. You could find **reset button** of your target board from :ref:`Board pin mapping`. If your reset was correct you will see something like this in terminal :
 
 .. literalinclude:: minicom/bootloader_data.txt
    :language: bash
@@ -35,7 +35,7 @@ You could reset target board by pressing the **reset button**.You should reset t
 Uploading Program to Target Board
 ---------------------------------
 
-While uploading, we are trasferring the **.bin** file to the target board and executing that file on target board. VEGA SDK supports many methods for uploading program.Follow the method supported by your target board. Upload mode is set using **BOOT SEL** Switch. Find BOOT SEL Switch from :ref:`Board pin mapping`.
+While uploading, we are trasferring the **.bin** file to the target board and executing that file on target board. VEGA SDK supports many methods for uploading program. Follow the method supported by your target board. Upload mode is set using **BOOT SEL** Switch. Find BOOT SEL Switch from :ref:`Board pin mapping`.
 
 +-----------------------------+-----------------------+----------------------------------+
 | Thejas 32 (Arty 35T)        | BOOT SEL ON           | :ref:`Uploading Using UART`      |
@@ -78,7 +78,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
 #. Open **minicom**, **reset** board and make sure Transfer mode is **ETHERNET**.
 
-#. You could upload program to target board using ``make`` command.To upload program use :
+#. You could upload program to target board using ``make`` command. To upload program use :
 
    .. code-block:: bash
 

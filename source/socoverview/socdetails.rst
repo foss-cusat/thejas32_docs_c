@@ -3,10 +3,10 @@ SoC Details
 
 THEJAS32 SoC
 ------------
-THEJAS32 is a SoC based on VEGA ET1031 Microprocessor which is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This SoC can be used  to build robust systems in low power IoT domain.The peripherals that are available in THEJAS32 SoC are GPIO, Interrupt Controller, Timers, RAM, SPI, UART, I2C, PWM and ADC. Details given below.
+THEJAS32 is a SoC based on VEGA ET1031 Microprocessor which is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This SoC can be used  to build robust systems in low power IoT domain. The peripherals that are available in THEJAS32 SoC are GPIO, Interrupt Controller, Timers, RAM, SPI, UART, I2C, PWM and ADC. Details given below.
 
 +------------------+------------------+
-|     Processor    |  VEGA ET1031    |
+|     Processor    |  VEGA ET1031     |
 +------------------+------------------+
 |       RAM        |     128KB        |
 +------------------+------------------+
@@ -30,7 +30,7 @@ THEJAS64 SoC
 THEJAS64 is a SoC based on VEGA AS1061 Microprocessor which is a 64-bit 6-stage in-order RISC-V processor core. It is capable of delivering high performance with branch prediction for efficient branch execution, and Instruction and Data caches. The peripherals that are available in THEJAS64 SoC are 10/100 Ethernet, GPIO, Interrupt Controller, Timers, DDR RAM, SRAM, SPI, UART, I2C, PWM and ADC. Details given below.
 
 +------------------+------------------+
-|     Processor    |   VEGA AS1061   |
+|     Processor    |   VEGA AS1061    |
 +------------------+------------------+
 |       RAM        |     256MB        |
 +------------------+------------------+

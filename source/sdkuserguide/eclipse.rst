@@ -15,14 +15,14 @@ Eclipse is a Java-based application and it requires a Java runtime environment (
 
 Download **Eclipse IDE installer** for ``Linux 64-bit`` version from https://www.eclipse.org/downloads/
 
-The name of downloaded file will be ``eclipse-inst-linux64.tar.gz``.Extract the archive and :
+The name of downloaded file will be ``eclipse-inst-linux64.tar.gz``. Extract the archive and :
 
 .. code-block:: bash
     
   cd eclipse-installer
   ./eclipse-inst
 
-Select **Eclipse IDE for C/C++ Developers** and click **INSTALL**.After installation to Open Eclipse go to installation directory 
+Select **Eclipse IDE for C/C++ Developers** and click **INSTALL**. After installation to Open Eclipse go to installation directory 
 
 .. code-block:: bash
     
