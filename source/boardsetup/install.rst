@@ -26,8 +26,8 @@ Vivado Lab Edition
      sudo ./install_drivers
 
 
-.. note::
-   WARNING: Cable(s) on the system must be unplugged and then plugged back, in order for the driver scripts to update the cables.
+.. warning::
+   Cable(s) on the system must be unplugged and then plugged back, in order for the driver scripts to update the cables.
 
 - Add **Vivado Lab Edition** main directory path *(Eg :-/home/user/Vivado_Lab)* to **VEGA_VIVADO_PATH** variable.
 
@@ -46,4 +46,4 @@ Vivado Lab Edition
 
 VEGA Tools
 ----------
- Refer :ref:`Install VEGA Tools`.
+- Refer :ref:`Install VEGA Tools`.

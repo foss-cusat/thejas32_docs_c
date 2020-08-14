@@ -9,6 +9,10 @@ The example projects can be found under the ``examples/`` directory.
 
   - Prints "Hello, World" to ``uart0``.
 
+- gpio/proximity_sensor_pgm
+
+  - Proximity sensor program using ``gpio``.
+
 - spi/spi_write_read_pgm
 
   - Writes some data to ``eeprom`` and read backs the data using ``spi``.
@@ -24,3 +28,7 @@ The example projects can be found under the ``examples/`` directory.
 - timer/timer_sample_pgm
 
   - Timers are loaded with values and waits for interrupt in polling mode.
+
+- adc/adc_sample_pgm
+
+  - Read all ``adc`` channel values and display it via ``uart0``.

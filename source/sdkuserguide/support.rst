@@ -24,3 +24,11 @@ The supported hardwares in  API can be found under the ``bsp/drivers/`` director
 - TIMER
 
   - TIMER related API functions are defined in ``timer/``.
+
+- ADC
+
+  - ADC related API functions are defined in ``adc/``.
+
+- PLIC
+
+  - PLIC related API functions are defined in ``ext_interrupt/``.

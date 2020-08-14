@@ -73,13 +73,13 @@ Clone VEGA SDK
 
 VEGA SDK supports several development boards. Choose the setup script according to your target development board.  
 
-- For **THEJAS 32** (Arty 35T)
+- For **THEJAS32** (Arty A7 35T)
 
   .. code-block:: bash
 
    ./setup-thejas32.sh
 
-- For **THEJAS 64** (Arty 100T)
+- For **THEJAS64** (Arty A7 100T)
 
   .. code-block:: bash
 
