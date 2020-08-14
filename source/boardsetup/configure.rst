@@ -5,11 +5,7 @@ This method should only be followed if there is change in the **mcs** file.
 
 #. Download the **zip** file from the website or use the **mcs** emailed directly.
 
-<<<<<<< HEAD
-#. Extract it anywhere and move inside the directory, ``vega-tools/utils/boards/*your_target_board*/``.
-=======
-#. Extract it anywhere and move inside the folder vega-tools/utils/fpga_tools/**your_target_board**.
->>>>>>> f3b48fc17fe18d49f16aa93971553880257afcd2
+#. Extract it anywhere and move inside the directory, ``vega-tools/utils/fpga_tools/*your_target_board*/``.
 
 #. After the above step is done, in the terminal, execute **./mcs_upload.sh**. This will automatically start programming the Flash with the given **mcs** file.
 
