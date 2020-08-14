@@ -3,7 +3,7 @@ Programming FPGA Con​figuration Flash​
 
 This method should only be followed if there is change in the **.mcs** file.
 
-#. Download the zip file from the website / or use the mcs emailed directly.
+#. Download the zip file from the website or use the mcs emailed directly.
 
 #. Extract it anywhere and move inside the folder vega-tools/utils/boards/**your_target_board**.
 
