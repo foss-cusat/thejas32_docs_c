@@ -6,7 +6,7 @@ Running Program on Target Board
 Setting Up Serial Device
 ------------------------
 
-We are using Linux program ``minicom`` for serial communication. You could use any serial communication programs like ``python-serial``.
+We are using Linux application ``minicom`` for serial communication. You could use any other serial communication applications like ``python-serial``.
 
 .. note::
    Make sure that the board is connected to the host PC via micro USB cable. Also ensure that you use the correct **serial device**! In most cases it would be ``/dev/ttyUSB1``.
@@ -29,8 +29,7 @@ Resetting Target Board
 You could reset target board by pressing the **reset button**. You should reset the Board every time before you upload programs to the Board. You could find **reset button** of your target board from :ref:`Board pin mapping`. If your reset was correct you will see something like this in terminal :
 
 .. literalinclude:: minicom/bootloader_data.txt
-   :language: bash
-   :emphasize-lines: 11,16
+   :language: none
 
 Uploading Program to Target Board
 ---------------------------------
@@ -57,7 +56,7 @@ Uploading using **UART** method uses **XMODEM protocol** to upload program.
 #. Use **CTRL+A S** to enter file sending menu and select **xmodem** by pressing **Enter**.
 
    .. literalinclude:: minicom/file_sending_menu.txt
-      :language: bash
+      :language: none
       :emphasize-lines: 4
 
 #. In the next window, with **space bar** select the **.bin** file to be transferred, by pressing **Enter**, transfer process starts.
@@ -84,22 +83,13 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
 #. If the file was uploaded successfully, then you will see the following message in terminal :
 
-   .. code-block:: bash
-   
-      Sat Jul 18 23:16:27 IST 2020
-      No of files :1
-      address 1 : 0x80000000 [ bbl.bin ]
-      entry : 0x80000000
-      Mac : a02201018e
-      Total files :1
-      File : bbl.bin
-      Read count 7076644 
-      ..........File checksum: 16ab1ad5 
+   .. literalinclude:: minicom/ethernet_sending_log.txt
+      :language: none
 
 Uploading To Flash
 ^^^^^^^^^^^^^^^^^^
 
-This method can be used for **standalone** applications. Here the program is saved in FLASH memory. You could upload program to FLASH memory in target board using ``make`` command. To upload program use :
+This method can be used for **standalone** applications. Here the program is saved in Flash memory. You could upload program to FLASH memory in target board using ``make`` command. To upload program use :
 
 .. code-block:: bash
 

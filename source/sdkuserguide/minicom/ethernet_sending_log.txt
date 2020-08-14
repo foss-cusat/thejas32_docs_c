@@ -1,0 +1,9 @@
+Sat Jul 18 23:16:27 IST 2020
+No of files :1
+address 1 : 0x80000000 [ bbl.bin ]
+entry : 0x80000000
+Mac : a02201018e
+Total files :1
+File : bbl.bin
+Read count 7076644
+..........File checksum: 16ab1ad5

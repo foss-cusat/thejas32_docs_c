@@ -1,6 +1,6 @@
 ===============================================================
 
-VEGA Series Microprocessors Developed By       : CDAC(T), INDIA
+VEGA Series Microprocessors Developed By       : CDAC, INDIA
 
 Bootloader, ver 1.0.0 [ Thu Aug  6 11:52:41 IST 2020 #39]
 

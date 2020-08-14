@@ -1,6 +1,6 @@
-***********************
-VEGA Processors and SoC
-***********************
+************************
+VEGA Processors and SoCs
+************************
 
 .. index:: SoC Overview
 

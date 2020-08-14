@@ -31,4 +31,4 @@ The supported hardwares in  API can be found under the ``bsp/drivers/`` director
 
 - PLIC
 
-  - PLIC related API functions are defined in ``ext_interrupt/``.
+  - PLIC related API functions are defined in ``interrupt/``.

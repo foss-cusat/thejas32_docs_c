@@ -27,11 +27,13 @@ If your ``make`` command end like following,
 
 then your build is successful. After a successful build, an **elf** file, **.bin** file, **.dump** file and a **.hex** file will be created in the ``build/`` directory. **.dump** file contains your program in assembly form. 
  
-Cleaning a Target Program Build Directory
+Cleaning a Target Project Build Directory
 -----------------------------------------
 
-The clean target can be used to restore a **target** program’s directory to a clean state.
+The clean target can be used to restore a **target** project’s directory to a clean state.
 
 .. code-block:: bash
 
     make clean
+
+This will remove the ``build/`` directory of the target  project.

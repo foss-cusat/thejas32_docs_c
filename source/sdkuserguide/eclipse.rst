@@ -61,7 +61,7 @@ Running SDK Projects in Eclipse IDE
     :alt: Eclipse Show Local Terminal
 
 .. warning::
-    Before giving ``upload`` command do all the steps except **Uploading Program to Target Board** in :ref:`Running Program on Target Board` Section.
+    Before giving ``make upload`` command do all the steps in  :ref:`Setting Up Serial Device` and :ref:`Resetting Target Board` subsections.
 
 - In **Terminal** Tab give command 
 
