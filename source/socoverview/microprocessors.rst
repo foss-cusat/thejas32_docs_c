@@ -8,7 +8,7 @@ C-DAC has successfully completed the design, development and validation of a ser
 VEGA ET1031
 ------------
 
-VEGA ET1031 is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This Microprocessor can be used as an effective work horse in low power IoT applications.
+VEGA ET1031 is a small and efficient 3-stage in-order 32-bit RISC-V processor core. This Microprocessor can be used as an effective workhorse in low power IoT applications.
 
 Key features :
 
