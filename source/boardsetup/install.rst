@@ -8,10 +8,11 @@ Vivado Lab Edition
 
 - First the user has to create a `Free Xilinx Account`_.
 
-- Once the account is created, login and download `Vivado Lab Edition 2018.3`_ *(full version not required)*, extract the package and install as follows.
+- Once the account is created, login and download `Vivado Lab Edition 2018.3`_ *(full version not required)*, extract the package and install as follows. Also please install dependent libraries using the below command.
 
    .. code-block:: bash
-
+   
+     sudo apt install libtinfo5 libncurses5
      cd Xilinx_Vivado_Lab_Lin_2018.3_1207_2324
      ./xsetup
 
