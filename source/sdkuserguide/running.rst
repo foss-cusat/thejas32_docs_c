@@ -37,17 +37,15 @@ Uploading Program to Target Board
 
 While uploading, we are transferring the **.bin** file to the target board and executing that file on target board. VEGA SDK supports many methods for uploading program. Follow the method supported by your target board. Upload mode is set using **BOOT SEL** Switch. Find BOOT SEL Switch from :ref:`Board pin mapping`.
 
-+-----------------------------+-----------------------+----------------------------------+
-| THEJAS 32 (Arty 35T)        | BOOT SEL ON           | :ref:`Uploading Using UART`      |
-|                             +-----------------------+----------------------------------+          
-|                             | BOOT SEL OFF          | :ref:`Uploading To Flash`        |
-+-----------------------------+-----------------------+----------------------------------+
-| THEJAS 64 (Arty 100T)       |                       | :ref:`Uploading Using Ethernet`  |
-|                             +-----------------------+----------------------------------+
-|                             | BOOT SEL ON           | :ref:`Uploading Using UART`      |
-|                             +-----------------------+----------------------------------+
-|                             | BOOT SEL OFF          |  :ref:`Uploading To Flash`       |
-+-----------------------------+-----------------------+----------------------------------+
++------------------------------+-----------------------+----------------------------------+
+| THEJAS 32                    | BOOT SEL ON           | :ref:`Uploading Using UART`      |
+| (Arty 35T)                   +-----------------------+----------------------------------+          
+|                              | BOOT SEL OFF          | :ref:`Uploading To Flash`        |  
++------------------------------+-----------------------+----------------------------------+
+| THEJAS 64                    | BOOT SEL ON           | :ref:`Uploading Using Ethernet`  |
+| (Arty 100T)                  +-----------------------+----------------------------------+
+|                              | BOOT SEL OFF          |  :ref:`Uploading To Flash`       |
++------------------------------+-----------------------+----------------------------------+
 
 Uploading Using UART
 ^^^^^^^^^^^^^^^^^^^^
