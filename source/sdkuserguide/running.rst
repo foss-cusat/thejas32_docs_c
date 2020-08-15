@@ -89,7 +89,7 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 Uploading To Flash
 ^^^^^^^^^^^^^^^^^^
 
-This method can be used for **standalone** applications. Here the program is saved in Flash memory. You could upload program to FLASH memory in target board using ``make`` command. To upload program use :
+This method can be used for **standalone** applications. Here the program is saved in Flash memory. You could upload program to Flash memory in target board using ``make`` command. To upload program use :
 
 .. code-block:: bash
 
