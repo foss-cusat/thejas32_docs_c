@@ -89,6 +89,7 @@ html_theme_options = {
 	'logo': 'logo.png',
 	"logo_name": True,
     	"logo_text_align": "center",
+	 "analytics_id": "UA-175691203-1",
 	#"description": "Family of Microprocessors",
 }
 
