@@ -52,7 +52,7 @@ Install VEGA Tools
 
 VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and other utilities. To Install VEGA Tools :
 
-.. note::
+.. warning::
    Watch `How to get cdac-vega GitLab access video`_ before you **clone**.
 
 .. code-block:: bash
