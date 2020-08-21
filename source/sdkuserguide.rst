@@ -9,7 +9,7 @@ VEGA SDK is a C/C++ platform maintained by C-DAC, which makes it easy to develop
 C-DAC VEGA SDK is available from the `VEGA SDK Repository`_.
 
 .. _VEGA SDK Repository:
-   https://gitlab.com/cdac-vega/vega-sdk
+   https://gitlab.com/cdac-vega/
 
 .. toctree::
    :maxdepth: 2
