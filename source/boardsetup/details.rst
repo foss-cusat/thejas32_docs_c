@@ -12,7 +12,9 @@ There are development boards for both THEJAS32 and THEJAS64 SoCs. The details on
 Board Availability
 ------------------
 
-The boards can be bought from **Digilent**.
+These FPGA boards are provided to all Semifinalist Teams at no cost under Swadeshi Microprocessor Challenge.
+
+OR you may buy it from **Digilent**.
 
 - https://store.digilentinc.com/arty-a7-artix-7-fpga-development-board-for-makers-and-hobbyists/
 
