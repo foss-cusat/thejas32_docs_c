@@ -11,6 +11,8 @@ Recommended Method :
 
 - Remove all **.c** and **.h** files in  *your_custom_project*.
 
+- Change the ``EXECUTABLE_NAME`` variable in the **MakeFile** to EXECUTABLE_NAME= *your_custom_project*.
+
 - Create your own **.c** file say, *your_custom_project.c* and implement your logic.
 
 - Include necessary API header files to use supported hardwares like SPI,I2C etc.
