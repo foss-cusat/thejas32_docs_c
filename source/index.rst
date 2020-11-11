@@ -11,6 +11,7 @@ As part of the **स्वदेशी Microprocessor Challenge**, C-DAC will ma
    socoverview
    boardsetup
    sdkuserguide
+   linuxOnVega
 
 Indices and tables
 ------------------
