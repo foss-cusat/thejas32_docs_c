@@ -39,11 +39,11 @@ While uploading, we are transferring the **.bin** file to the target board and e
 +------------------------------+-----------------------+----------------------------------+
 | THEJAS 32                    | BOOT SEL ON           | :ref:`Uploading Using UART`      |
 | (Arty 35T)                   +-----------------------+----------------------------------+          
-|                              | BOOT SEL OFF          | :ref:`Uploading To Flash`        |  
+|                              | BOOT SEL OFF          | Boot from Flash                  |  
 +------------------------------+-----------------------+----------------------------------+
 | THEJAS 64                    | BOOT SEL ON           | :ref:`Uploading Using Ethernet`  |
 | (Arty 100T)                  +-----------------------+----------------------------------+
-|                              | BOOT SEL OFF          |  :ref:`Uploading To Flash`       |
+|                              | BOOT SEL OFF          | Boot from Flash                  |
 +------------------------------+-----------------------+----------------------------------+
 
 Uploading Using UART
@@ -85,13 +85,4 @@ Uploading using **Ethernet** method uses **Raw Packet** to upload program.
 
    .. literalinclude:: minicom/ethernet_sending_log.txt
       :language: none
-
-Uploading To Flash
-^^^^^^^^^^^^^^^^^^
-
-This method can be used for **standalone** applications. Here the program is saved in Flash memory. You could upload program to Flash memory in target board using ``make`` command. To upload program use :
-
-.. code-block:: bash
-
-   make flash_upload
 
