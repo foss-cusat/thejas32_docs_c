@@ -3,8 +3,8 @@ SL.NO,THEJAS32,ARTY BOARD,REMARKS
 2,A1,A1 (J1),Analog pin A1 connected to ADC via connector J1
 3,A2,A2 (J1),Analog pin A2 connected to ADC via connector J1
 4,A3,A3 (J1),Analog pin A3 connected to ADC via connector J1
-5,IIC0-SDA,A4 (J1),SDA pin or IIC0 via connector J1
-6,IIC0-SCL,A5 (J1),SCL pin or IIC0 via connector J1
+5,I2C0-SDA,A4 (J1),SDA pin or I2C0 via connector J1
+6,I2C0-SCL,A5 (J1),SCL pin or I2C0 via connector J1
 7,GPIO11,IO34 (J2),GPIO pin 11 via connector J2
 8,GPIO12,IO35 (J2),GPIO pin 12 via connector J2
 9,GPIO13,IO36 (J2),GPIO pin 13 via connector J2
@@ -19,8 +19,8 @@ SL.NO,THEJAS32,ARTY BOARD,REMARKS
 18,SPI0-MOSI,IO11 (J3),MOSI pin for SPI0 via connector J3
 19,SPI0-MISO,IO12 (J3),MISO pin for SPI0 via connector J3
 20,SPI0-SCLK,IO13 (J3),SCLK pin for SPI0 via connector J3
-21,IIC1-SDA,SDA (J3),SDA pin or IIC1 via connector J3
-22,IIC1-SCL,SDL (J3),SCL pin or IIC1 via connector J3
+21,I2C1-SDA,SDA (J3),SDA pin or I2C1 via connector J3
+22,I2C1-SCL,SDL (J3),SCL pin or I2C1 via connector J3
 23,UART1-RX,IO0 (J4),Data reception pin for UART1 via connector J4
 24,UART1-TX,IO1 (J4),Data transmission pin for UART1 via connector J4
 25,GPIO0,IO2 (J4),GPIO pin 0 via connector J4
