@@ -1,19 +1,23 @@
- =============================================================================
- VEGA Series of Microprocessors Developed By C-DAC, INDIA
 
- Bootloader, ver 1.0.0 [(hdg@cdac) Wed Aug 19 17:40:00 IST 2020 #70]
+ +-----------------------------------------------------------------------------+
+ |           VEGA Series of Microprocessors Developed By C-DAC, INDIA          |
+ |     Microprocessor Development Programme, Funded by MeitY, Govt. of India   |
+ +-----------------------------------------------------------------------------+
+ | Bootloader, ver 1.0.0 [  (hdg@cdac_tvm) Tue Dec  15 16:50:32 IST 2020 #135] |
+ |                                                                             |
+ |  ___    _________________________          ISA  : RISC-V [RV32IM]           |
+ |  __ |  / /__  ____/_  ____/__    |                                          |
+ |  __ | / /__  __/  _  / __ __  /| |         CPU  : VEGA ET1031               |
+ |  __ |/ / _  /___  / /_/ / _  ___ |                                          |
+ |  _____/  /_____/  \____/  /_/  |_|         SoC  : THEJAS32                  |
+ +---------------------------------------+-------------------------------------+
+ |         www.vegaprocessors.in         |             vega@cdac.in            |
+ +---------------------------------------+-------------------------------------+
 
- ___    _________________________       ISA     : RISC-V [RV32IM]
- __ |  / /__  ____/_  ____/__    |
- __ | / /__  __/  _  / __ __  /| |      CPU     : VEGA ET1031
- __ |/ / _  /___  / /_/ / _  ___ |
- _____/  /_____/  \____/  /_/  |_|      SoC     : THEJAS32
- =============================================================================
-                                                                                
-                                                                                
- Transfer mode  : UART XMODEM                                                   
-                                                                                
- IRAM           :  [0x20000 - 0x3FFFF] [128 KB]                                 
-                                                                                
- Please send file using XMODEM and then press ENTER key.                        
- CCCCCCCCCCCCCCCCCCCCCCCCC
+ Transfer mode  : UART XMODEM
+ 
+ IRAM           : [0x200000 - 0x23E7FF] [250 KB]
+ 
+ Please send file using XMODEM and then press ENTER key.
+ CCCCCCCCCCCCC
+

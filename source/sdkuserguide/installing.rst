@@ -67,26 +67,15 @@ VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and ot
 Install VEGA SDK
 ----------------
 
-Clone VEGA SDK
+Clone and install VEGA SDK
 
 .. code-block:: bash
 
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
+   git checkout aries
+   ./setup.sh
 
-VEGA SDK supports several development boards. Choose the setup script according to your target development board.  
-
-- For **THEJAS32** (Arty A7-35T)
-
-  .. code-block:: bash
-
-   ./setup-thejas32.sh
-
-- For **THEJAS64** (Arty A7-100T)
-
-  .. code-block:: bash
-
-   ./setup-thejas64.sh
 
 .. index:: Update VEGA SDK
 

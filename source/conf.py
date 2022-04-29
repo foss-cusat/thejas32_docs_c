@@ -20,7 +20,7 @@
 # -- Project information -----------------------------------------------------
 
 project = u'VEGA Processor'
-copyright = u'2021, C-DAC'
+copyright = u'2022, Centre for Development of Advanced Computing'
 author = u'Centre for Development of Advanced Computing'
 
 # The short X.Y version
@@ -90,6 +90,7 @@ html_theme_options = {
 	"logo_name": True,
     	"logo_text_align": "center",
 	 "analytics_id": "UA-175691203-1",
+	 "show_powered_by": False,
 	#"description": "Family of Microprocessors",
 }
 

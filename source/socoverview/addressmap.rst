@@ -10,11 +10,4 @@ THEJAS32 Address Map
    :class: longtable
    :header-rows: 1
 
-.. index:: Thejas 64 Address Map
 
-THEJAS64 Address Map
---------------------
-.. csv-table::
-   :file: addressmap/thejus64.csv
-   :class: longtable
-   :header-rows: 1

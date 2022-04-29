@@ -1,10 +1,10 @@
-Setting Up The Board 
-====================
+Setting Up ARIES Board 
+======================
 
 Powering the board
 -------------------
 
-There are three ways of powering Arty-7 series board. This power source can come from the Digilent USB-JTAG port (J10) or it can be derived from a 7 to 15 Volt DC power supply that’s connected to the Power Jack (J13) or Pin 8 of Header (J7). For more information about powering the board read `Arty A7 Power Supplies`_. 
+There are three ways of powering Arty-7 series board. This power source can come from the Digilent USB-JTAG port (J10) or it can be derived from a 7 to 15 Volt DC power supply that’s connected to the Power Jack (J13) or Pin 8 of Header (J7). 
 
 In this entire flow we recommend using **micro USB**, as it can be used to power the board, program the FPGA and also can function as primary UART in one go.
 
@@ -23,6 +23,4 @@ This connector’s primary function is to provide power to the board as well as 
 
 If everything is correct then user can see the bootloader in the UART terminal (refer :ref:`Setting Up Serial Device`). The program from the user can be sent by referring :ref:`Uploading Program to Target Board`.
 
-.. _Arty A7 Power Supplies:
-   https://reference.digilentinc.com/reference/programmable-logic/arty-a7/reference-manual#power_supplies
 

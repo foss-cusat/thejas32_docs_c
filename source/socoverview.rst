@@ -8,5 +8,5 @@ VEGA Processors and SoCs
    :maxdepth: 2
 
    socoverview/microprocessors
-   socoverview/socdetails
+   socoverview/boards
    socoverview/addressmap
