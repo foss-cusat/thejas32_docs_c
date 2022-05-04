@@ -13,7 +13,7 @@ Basic connection
 
 The basic connection of the board prior to the advanced usage (while using separate connections from GPIO’s or voltage pins to other modules) can be observed in the image attached. As seen from the following figure user needs to connect a micro USB to the connector J10.
 
-.. thumbnail:: arty-7/usb-power.jpg
+.. thumbnail:: aries/usb-power.jpg
     :align: center
     :alt: Micro USB Connection
     :width: 500px

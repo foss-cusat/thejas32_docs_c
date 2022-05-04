@@ -1,15 +1,20 @@
 Board pin mapping
 =================
 
-THEJAS32 Pin Mapping
---------------------
+ARIES V2.0 Pin Mapping
+----------------------
 
-.. thumbnail:: pinmap/thejus32-pinout.jpg
-    :align: center
-    :alt: THEJAS 32 Pin mapping
-    :title: THEJAS 32 Pin mapping.
+- `ARIES V2.0 pinmap`_
+   
+   
+ARIES MICRO V1.0 Pin Mapping
+----------------------------
 
-.. csv-table:: THEJAS 32 Pin Map Table
-   :file: pinmap/thejus32-pinout.csv
-   :class: longtable
-   :header-rows: 1
+- `ARIES MICRO V1.0 pinmap`_
+
+
+.. _ARIES V2.0 pinmap:
+   https://vegaprocessors.in/files/PINOUT_ARIES%20V2.0_.pdf
+   
+.. _ARIES MICRO V1.0 pinmap:
+   https://vegaprocessors.in/files/PINOUT_ARIES_MICRO%20V1.0.pdf
