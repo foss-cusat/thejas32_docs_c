@@ -37,7 +37,12 @@ Opening SDK Projects in Eclipse IDE
     :align: center
     :alt: Open Makefile Project with Existing Code
 
-- Browse to existing code location, select 'CROSS GCC' option for toolchain indexer and click **Finish** button.
+- Browse to existing code location, 
+.. image:: eclipse/eclipse-open-existing-project.png
+
+- Select 'CROSS GCC' option for toolchain indexer and click **Finish** button.
+.. image:: eclipse/eclipse-import.png
+
 
 .. note::
    To Create a new project refer :ref:`Creating a Project` Section of Documentation.

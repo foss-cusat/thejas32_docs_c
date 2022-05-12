@@ -73,7 +73,7 @@ Clone and install VEGA SDK
 
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
-   git checkout aries
+   git checkout aries  *[This step is only for ARIES Boards]*
    ./setup.sh
 
 
@@ -86,9 +86,8 @@ If you'd like to update your SDK/Tools to the latest version, go to respective d
 
 .. code-block:: bash
 
-   git pull origin master
-   git submodule update --init --recursive
-
+   git pull 
+   
 .. note::
    It is recommended to update **VEGA Tools** before you update **VEGA SDK**.
 
