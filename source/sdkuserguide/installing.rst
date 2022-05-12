@@ -73,7 +73,7 @@ Clone and install VEGA SDK
 
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
-   git checkout aries  *[This step is only for ARIES Boards]*
+   git checkout aries           *This step is only for ARIES Boards*
    ./setup.sh
 
 
