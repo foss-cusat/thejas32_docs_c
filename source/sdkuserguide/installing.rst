@@ -55,9 +55,20 @@ VEGA Tools contains necessary RISC-V Toolchains to compile C/C++ programs and ot
 .. warning::
    Watch `How to get cdac-vega GitLab access video`_ before you **clone**.
 
+For Thejas32 SoC (Aries Boards)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 .. code-block:: bash
 
-   git clone https://gitlab.com/cdac-vega/vega-tools.git
+   git clone https://gitlab.com/cdac-vega/vega-tools-rv32.git
+   cd vega-tools
+   ./setup-env.sh
+   cd ..
+
+For Thejas64 SoC
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. code-block:: bash
+
+   git clone https://gitlab.com/cdac-vega/vega-tools-rv64.git
    cd vega-tools
    ./setup-env.sh
    cd ..
@@ -69,12 +80,22 @@ Install VEGA SDK
 
 Clone and install VEGA SDK
 
+For Thejas32 SoC (Aries Boards)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 .. code-block:: bash
 
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
    git checkout aries           *This step is only for ARIES Boards*
    ./setup.sh
+
+For Thejas64 SoC
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. code-block:: bash
+
+   git clone https://gitlab.com/cdac-vega/vega-sdk.git
+   cd vega-sdk
+   ./setup-thejas64.sh
 
 
 .. index:: Update VEGA SDK
