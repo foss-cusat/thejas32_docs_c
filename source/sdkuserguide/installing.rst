@@ -86,7 +86,7 @@ For Thejas32 SoC (Aries Boards)
 
    git clone https://gitlab.com/cdac-vega/vega-sdk.git
    cd vega-sdk
-   git checkout aries           *This step is only for ARIES Boards*
+   git checkout aries           
    ./setup.sh
 
 For Thejas64 SoC
