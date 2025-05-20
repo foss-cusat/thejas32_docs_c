@@ -20,7 +20,7 @@
 # -- Project information -----------------------------------------------------
 
 project = u'VEGA Processor'
-copyright = u'2022, Centre for Development of Advanced Computing'
+copyright = u'2025, Centre for Development of Advanced Computing'
 author = u'Centre for Development of Advanced Computing'
 
 # The short X.Y version
