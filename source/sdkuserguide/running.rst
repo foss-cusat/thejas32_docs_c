@@ -39,7 +39,7 @@ While uploading, we are transferring the **.bin** file to the target board and e
 +------------------------------+-----------------------+----------------------------------+
 | ARIES                        | BOOT SEL OPEN         | :ref:`Uploading Using UART`      |
 | Board                        +-----------------------+----------------------------------+          
-|                              | BOOT SEL CLOSE        | Boot from Flash                  |  
+|                              | BOOT SEL CLOSE        | :ref:`Boot from Flash`           |  
 +------------------------------+-----------------------+----------------------------------+
 
 Uploading Using UART
@@ -60,4 +60,26 @@ Uploading using **UART** method uses **XMODEM protocol** to upload program.
 #. Wait until the process is completed. The screen should display how much data has been transferred.
 
 #. After completing transfer the Program will start to execute.
+
+
+Boot from Flash
+^^^^^^^^^^^^^^^
+
+#. Download the :download:`flasher.bin <files/flasher.bin>` and place it in the `vega-sdk/bin` directory.
+
+#. Launch **minicom**, **reset** the board, and ensure that the transfer mode is set to **UART XMODEM**.
+
+#. Press **CTRL+A S** to access the file transfer menu, and select the **xmodem** protocol by pressing **Enter**.
+
+   .. literalinclude:: minicom/file_sending_menu.txt
+      :language: none
+      :emphasize-lines: 4
+
+#. The flash will be erased and will wait for the main program to be transmitted.
+
+#. Transfer your compiled program binary to the board using the xmodem protocol.
+
+#. Place the jumper on header **J12 (BOOT_SEL)**.
+
+#. Reset the board to execute the newly flashed program.
 
