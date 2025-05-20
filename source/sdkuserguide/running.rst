@@ -65,7 +65,7 @@ Uploading using **UART** method uses **XMODEM protocol** to upload program.
 Boot from Flash
 ^^^^^^^^^^^^^^^
 
-#. Download the :download:`flasher.bin <files/flasher.bin>` and place it in the `vega-sdk/bin` directory.
+#. Download the :download:`flasher.bin <_static/files/flasher.bin>` and place it in the `vega-sdk/bin` directory.
 
 #. Launch **minicom**, **reset** the board, and ensure that the transfer mode is set to **UART XMODEM**.
 
