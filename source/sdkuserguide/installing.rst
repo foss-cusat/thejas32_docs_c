@@ -60,7 +60,7 @@ For Thejas32 SoC (Aries Boards)
 .. code-block:: bash
 
    git clone https://gitlab.com/cdac-vega/vega-tools-rv32.git
-   cd vega-tools
+   cd vega-tools-rv32
    ./setup-env.sh
    cd ..
 
@@ -69,7 +69,7 @@ For Thejas64 SoC
 .. code-block:: bash
 
    git clone https://gitlab.com/cdac-vega/vega-tools-rv64.git
-   cd vega-tools
+   cd vega-tools-rv64
    ./setup-env.sh
    cd ..
 
